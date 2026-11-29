@@ -1,0 +1,16 @@
+Week 3 NLP Model Building - experiment summary
+Dataset: 40 demo reviews; balanced positive/negative; fixed seed 42; 75/25 split.
+
+Logistic Regression
+accuracy: 0.5000
+precision: 0.5000
+recall: 0.2000
+f1: 0.2857
+Confusion matrix [negative, positive]: [[4, 1], [4, 1]]
+
+Multinomial Naive Bayes
+accuracy: 0.5000
+precision: 0.5000
+recall: 0.2000
+f1: 0.2857
+Confusion matrix [negative, positive]: [[4, 1], [4, 1]]

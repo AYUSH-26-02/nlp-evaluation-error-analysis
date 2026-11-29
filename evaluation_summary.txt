@@ -1,0 +1,18 @@
+WEEK 4 - EVALUATION AND ERROR ANALYSIS
+Dataset: 40 hand-authored demonstration reviews; 20 positive, 20 negative.
+Split: stratified 75/25; random_state=42; test set=10 reviews.
+
+Logistic Regression
+accuracy: 0.5000
+precision_positive: 0.5000
+recall_positive: 0.2000
+f1_positive: 0.2857
+Confusion matrix [negative, positive]: [[4, 1], [4, 1]]
+
+Multinomial Naive Bayes
+accuracy: 0.5000
+precision_positive: 0.5000
+recall_positive: 0.2000
+f1_positive: 0.2857
+Confusion matrix [negative, positive]: [[4, 1], [4, 1]]
+

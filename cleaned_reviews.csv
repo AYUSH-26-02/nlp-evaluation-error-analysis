@@ -1,0 +1,41 @@
+review,sentiment,clean_review,word_count
+An excellent film with brilliant acting and a moving story.,positive,an excellent film with brilliant acting and a moving story.,10
+I loved this movie; the direction was thoughtful and the ending was satisfying.,positive,i loved this movie; the direction was thoughtful and the ending was satisfying.,13
+Wonderful performances make this entertaining and memorable.,positive,wonderful performances make this entertaining and memorable.,7
+"A beautiful story, strong characters, and impressive cinematography.",positive,"a beautiful story, strong characters, and impressive cinematography.",8
+This was a delightful film that kept me interested throughout.,positive,this was a delightful film that kept me interested throughout.,10
+The screenplay is clever and the cast delivers outstanding performances.,positive,the screenplay is clever and the cast delivers outstanding performances.,10
+"Funny, warm, and genuinely enjoyable from beginning to end.",positive,"funny, warm, and genuinely enjoyable from beginning to end.",9
+A powerful movie with an emotional story and excellent music.,positive,a powerful movie with an emotional story and excellent music.,10
+"The film is engaging, well paced, and worth watching.",positive,"the film is engaging, well paced, and worth watching.",9
+Great acting and a surprisingly original plot make this a winner.,positive,great acting and a surprisingly original plot make this a winner.,11
+I would happily watch this movie again; it was fantastic.,positive,i would happily watch this movie again; it was fantastic.,10
+An impressive production with convincing characters and sharp dialogue.,positive,an impressive production with convincing characters and sharp dialogue.,9
+The story was inspiring and every scene felt meaningful.,positive,the story was inspiring and every scene felt meaningful.,9
+Brilliant direction turns a simple idea into a great movie.,positive,brilliant direction turns a simple idea into a great movie.,10
+An enjoyable experience with a strong ending and lovely performances.,positive,an enjoyable experience with a strong ending and lovely performances.,10
+"Highly entertaining, beautifully filmed, and emotionally satisfying.",positive,"highly entertaining, beautifully filmed, and emotionally satisfying.",7
+The actors are excellent and the story never feels boring.,positive,the actors are excellent and the story never feels boring.,10
+A charming movie with smart writing and wonderful humour.,positive,a charming movie with smart writing and wonderful humour.,9
+This film exceeded my expectations and I strongly recommend it.,positive,this film exceeded my expectations and i strongly recommend it.,10
+Superb performances and a gripping plot make this one of my favourites.,positive,superb performances and a gripping plot make this one of my favourites.,12
+This movie was boring and the acting was terrible.,negative,this movie was boring and the acting was terrible.,9
+I disliked the film because the story was confusing and slow.,negative,i disliked the film because the story was confusing and slow.,11
+A disappointing production with weak dialogue and poor performances.,negative,a disappointing production with weak dialogue and poor performances.,9
+The plot is predictable and the characters are not convincing.,negative,the plot is predictable and the characters are not convincing.,10
+I regret watching this dull and poorly directed movie.,negative,i regret watching this dull and poorly directed movie.,9
+Terrible pacing makes the film feel much longer than it is.,negative,terrible pacing makes the film feel much longer than it is.,11
+The screenplay is weak and the ending is frustrating.,negative,the screenplay is weak and the ending is frustrating.,9
+Bad acting and an uninteresting story ruined the experience.,negative,bad acting and an uninteresting story ruined the experience.,9
+This was a forgettable film with no meaningful characters.,negative,this was a forgettable film with no meaningful characters.,9
+"The movie is tedious, messy, and not worth watching.",negative,"the movie is tedious, messy, and not worth watching.",9
+I could not enjoy this film; the jokes were awful.,negative,i could not enjoy this film; the jokes were awful.,10
+A poor story and careless direction make this a failure.,negative,a poor story and careless direction make this a failure.,10
+The performances are lifeless and the plot goes nowhere.,negative,the performances are lifeless and the plot goes nowhere.,9
+An irritating movie with a disappointing ending.,negative,an irritating movie with a disappointing ending.,7
+Nothing about this film works; it is painfully boring.,negative,nothing about this film works; it is painfully boring.,9
+The story lacks focus and the music is unpleasant.,negative,the story lacks focus and the music is unpleasant.,9
+Overlong scenes and weak writing make this movie frustrating.,negative,overlong scenes and weak writing make this movie frustrating.,9
+I expected much better but this film was awful.,negative,i expected much better but this film was awful.,9
+The characters are shallow and the acting feels unnatural.,negative,the characters are shallow and the acting feels unnatural.,9
+"A dull, confusing, and badly made film that I cannot recommend.",negative,"a dull, confusing, and badly made film that i cannot recommend.",11

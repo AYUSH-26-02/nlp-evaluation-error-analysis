@@ -1,0 +1,11 @@
+model,row_id,review,actual_label,predicted_label,error_type
+Logistic Regression,11,An impressive production with convincing characters and sharp dialogue.,positive,negative,positive classified as negative
+Logistic Regression,17,A charming movie with smart writing and wonderful humour.,positive,negative,positive classified as negative
+Logistic Regression,8,"The film is engaging, well paced, and worth watching.",positive,negative,positive classified as negative
+Logistic Regression,1,I loved this movie; the direction was thoughtful and the ending was satisfying.,positive,negative,positive classified as negative
+Logistic Regression,27,Bad acting and an uninteresting story ruined the experience.,negative,positive,negative classified as positive
+Multinomial Naive Bayes,11,An impressive production with convincing characters and sharp dialogue.,positive,negative,positive classified as negative
+Multinomial Naive Bayes,17,A charming movie with smart writing and wonderful humour.,positive,negative,positive classified as negative
+Multinomial Naive Bayes,8,"The film is engaging, well paced, and worth watching.",positive,negative,positive classified as negative
+Multinomial Naive Bayes,1,I loved this movie; the direction was thoughtful and the ending was satisfying.,positive,negative,positive classified as negative
+Multinomial Naive Bayes,27,Bad acting and an uninteresting story ruined the experience.,negative,positive,negative classified as positive
